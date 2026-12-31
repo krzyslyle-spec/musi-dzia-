@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "enchbot",
+  "version": "1.0.0",
+  "name": "EnchBot",
+  "environment": "client",
+  "entrypoints": { "client": ["enchbot.Bot"] },
+  "mixins": ["enchbot.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*" }
+}

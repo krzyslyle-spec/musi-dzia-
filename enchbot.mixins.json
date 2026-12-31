@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "enchbot.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MiningMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
